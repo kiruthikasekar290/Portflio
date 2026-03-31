@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Kiruthika Chandrasekar — student and web developer. Portfolio showcasing projects, skills and contact details." />
+    <meta property="og:title" content="Kiruthika — Portfolio" />
+    <meta property="og:description" content="Student & web developer. Building responsive websites and apps with HTML, CSS, JavaScript and Java." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="" />
+    <meta property="og:image" content="kiruthi.jpeg" />
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <header class="navbar">
+        <div class="logo">Kiruthika</div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <button id="themeToggle" aria-label="Toggle theme" aria-pressed="false">🌙</button>
+    </header>
+
+   <section class="hero" id="home">
+    <div class="hero-content">
+        <a href="https://www.linkedin.com/in/kiruthikachandrasekar/" target="_blank">
+            <img src="kiruthi.jpeg" alt="Profile" class="profile-img" />
+        </a>
+
+        <h1 class="hero-text">
+            Hi, I'm <span id="name">Kiruthika</span>
+            <span class="scribbles"></span>
+        </h1>
+
+        <a href="#about" class="primary-btn">Explore Now</a>
+    </div>
+</section>
+
+<div id="projectModal" class="modal" aria-hidden="true">
+    <div class="modal-backdrop" data-close="true"></div>
+    <div class="modal-content" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <button class="modal-close" aria-label="Close">✕</button>
+        <h3 id="modalTitle">Project</h3>
+        <p id="modalDesc" class="section-desc">Technologies used:</p>
+        <div id="modalSkills" class="modal-skills"></div>
+    </div>
+</div>
+
+
+    <section class="about section" id="about">
+    <h2 class="section-title">About Me</h2>
+    <p class="section-desc">
+        I'm a 3rd-year computer science student who loves building practical, polished web experiences. I combine strong fundamentals in HTML and MySQL with hands-on experience in Java and JavaScript to create responsive interfaces and reliable backends. Recently I built a personal portfolio, an e-commerce prototype, and a voting application that emphasized usability and clean code.
+    </p>
+    <p class="section-desc">
+        I enjoy turning complex problems into simple, elegant solutions — whether that means optimizing a database query, refining a UI flow, or learning a new tool to ship faster. I'm open to internships and collaborative projects; check out my projects below or get in touch to work together.
+        <a href="#projects" class="primary-btn" style="margin-left:12px;">See Projects</a>
+    </p>
+
+    <h1 class="skills-title">Skills</h1>
+    <div class="skills-list">
+        <ol>
+            <li class="skill-item">
+                <div class="skill-row">
+                    <span class="skill-name">HTML</span>
+                    <span class="skill-percent">80%</span>
+                </div>
+                <div class="skill-bar" aria-hidden="true">
+                    <div class="skill-bar-fill" data-percent="80%"></div>
+                </div>
+            </li>
+            <li class="skill-item">
+                <div class="skill-row">
+                    <span class="skill-name">CSS</span>
+                    <span class="skill-percent">50%</span>
+                </div>
+                <div class="skill-bar" aria-hidden="true">
+                    <div class="skill-bar-fill" data-percent="50%"></div>
+                </div>
+            </li>
+            <li class="skill-item">
+                <div class="skill-row">
+                    <span class="skill-name">JavaScript</span>
+                    <span class="skill-percent">50%</span>
+                </div>
+                <div class="skill-bar" aria-hidden="true">
+                    <div class="skill-bar-fill" data-percent="50%"></div>
+                </div>
+            </li>
+            <li class="skill-item">
+                <div class="skill-row">
+                    <span class="skill-name">Java</span>
+                    <span class="skill-percent">70%</span>
+                </div>
+                <div class="skill-bar" aria-hidden="true">
+                    <div class="skill-bar-fill" data-percent="70%"></div>
+                </div>
+            </li>
+            <li class="skill-item">
+                <div class="skill-row">
+                    <span class="skill-name">MySQL</span>
+                    <span class="skill-percent">90%</span>
+                </div>
+                <div class="skill-bar" aria-hidden="true">
+                    <div class="skill-bar-fill" data-percent="90%"></div>
+                </div>
+            </li>
+        </ol>
+    </div>
+</section>
+
+
+    <section class="projects section" id="projects">
+        <h2 class="section-title">Projects</h2>
+        <div class="project-grid">
+            <div class="project-card slide" role="button" tabindex="0" data-title="Portfolio" data-langs="HTML:80;CSS:50;JavaScript:50">
+                <img src="project1.jpg" loading="lazy" class="project-img" alt="Project 1">
+                <p>Portfolio</p>
+            </div>
+            <div class="project-card slide" role="button" tabindex="0" data-title="E-Commerce Application" data-langs="HTML:80;CSS:70;JavaScript:60;Java:50;MySQL:80">
+                <img src="project2.jpg" loading="lazy" class="project-img" alt="Project 2">
+                <p>E-Commerce Application</p>
+            </div>
+            <div class="project-card slide" role="button" tabindex="0" data-title="Voting Application" data-langs="Java:80;MySQL:85;JavaScript:40;HTML:30">
+                <img src="project3.jpg" loading="lazy" class="project-img" alt="Project 3">
+                <p>Voting Application</p>
+            </div>
+        </div>
+            
+        </div>
+    </section>
+
+    <section id="contact" class="contact-modern">
+        <h2 class="title">Contact</h2>
+
+    <div class="contact-card">
+        <div class="contact-item">
+            <span class="icon">📧</span>
+            <p>Email</p>
+            <a href="mailto:kiruthikasekar290@gmail.com">kiruthikasekar290@gmail.com</a>
+        </div>
+
+       
+
+        <div class="contact-item">
+            <span class="icon">🔗</span>
+            <p>LinkedIn</p>
+            <a href="https://www.linkedin.com/in/kiruthikachandrasekar/" target="_blank" rel="noopener noreferrer">
+                Kiruthika Chandrasekar
+            </a>
+        </div>
+    </div>
+</section>
+
+
+
+
+    <div id="progressBar"></div>
+
+    <footer>
+    </footer>
+    <script src="script.js"></script>
+
+</body>
+</html>
